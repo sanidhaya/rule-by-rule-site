@@ -1,12 +1,13 @@
 # Rule by Rule site
 
-Static landing site for Rule by Rule. Plain HTML and CSS. No build step and no JavaScript.
+Static landing site for Rule by Rule. Plain HTML and CSS, plus one small script for movement on scroll. No build step and no libraries. The page reads the same with JavaScript off.
 
 ## Files
 
 - `index.html`: the landing page
 - `404.html`: the page shown for a missing address
 - `styles.css`: all styles
+- `script.js`: shows items as they enter the window and fills the two progress lines
 - `favicon.svg`: the tab icon
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 - `.github/workflows/pages.yml`: the deploy workflow

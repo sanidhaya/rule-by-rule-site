@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer blocking="render"></script>
 </head>
 <body>
   <a class="skip"  href="#main">Skip to content</a>
@@ -17,54 +18,92 @@
   <header class="dark">
     <div class="wrap">
       <p class="brand">Rule by Rule</p>
+      <nav>
+        <a href="#problem">Problem</a>
+        <a href="#get">What you get</a>
+        <a href="#how">How it works</a>
+      </nav>
+      <a class="button small" href="#demo">Request a demo</a>
     </div>
+    <div class="progress"></div>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="dark hero">
+      <div class="wrap pair">
+        <div>
+          <h1 class="reveal">Outside testing for AI agents that talk to customers.</h1>
+          <p class="lead reveal">We test the agent and show you, rule by rule, what it got right and wrong.</p>
+          <p class="actions reveal">
+            <a class="button" href="#demo">Request a demo</a>
+            <a href="#how">See how it works</a>
+          </p>
+        </div>
+        <div class="drawing">
+          <div class="talk reveal" aria-hidden="true">
+            <div><i></i><b>pass</b></div>
+            <div><i></i><b>pass</b></div>
+            <div class="fail"><i></i><b>fail</b></div>
+            <div><i></i><b>pass</b></div>
+            <div class="untested"><i></i><b>not tested</b></div>
+          </div>
+          <p class="reveal">Each result points to the exact line.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" aria-labelledby="problem-title">
       <div class="wrap">
-        <h1>Outside testing for AI agents that talk to customers.</h1>
-        <p class="lead">We test the agent and show you, rule by rule, what it got right and wrong.</p>
-        <a class="button" href="mailto:sanidhaya08sharma11@gmail.com">Ask for a sample report</a>
+        <h2 class="name reveal" id="problem-title">The problem</h2>
+        <p class="statement reveal">AI agents now collect debts, book appointments and quote prices. When one breaks a rule, the company is liable, and <mark>its only proof of what the agent did comes from the vendor.</mark></p>
       </div>
     </section>
 
-    <section aria-labelledby="problem">
-      <div class="wrap split">
-        <h2 id="problem">The problem</h2>
-        <p class="lead">AI agents now collect debts, book appointments and quote prices. When one breaks a rule, the company is liable, and its only proof of what the agent did comes from the vendor.</p>
-      </div>
-    </section>
-
-    <section class="ruled" aria-labelledby="get">
-      <div class="wrap split">
-        <h2 id="get">What you get</h2>
-        <ul class="points">
-          <li>Every rule cites its public source.</li>
-          <li>Every result points to an exact line in the conversation.</li>
-          <li>The same run can be reproduced and verified later.</li>
-          <li>The report states what it did not test.</li>
+    <section class="ruled" id="get" aria-labelledby="get-title">
+      <div class="wrap">
+        <p class="name reveal">What you get</p>
+        <h2 class="reveal" id="get-title">Evidence you can hand to someone else.</h2>
+        <ul class="cards">
+          <li class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14"/></svg>
+            Every rule cites its public source.
+          </li>
+          <li class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5h11M14 12h7M10 19h11M2.5 12H10M7 9l3 3-3 3"/></svg>
+            Every result points to an exact line in the conversation.
+          </li>
+          <li class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6l2.5 2.5M20.5 3.5v5h-5M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+            The same run can be reproduced and verified later.
+          </li>
+          <li class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h8"/><circle cx="12" cy="12" r="9" stroke-dasharray="3.2 2.45"/></svg>
+            The report states what it did not test.
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="ruled" aria-labelledby="how">
-      <div class="wrap">
-        <h2 id="how">How it works</h2>
+    <section class="ruled" id="how" aria-labelledby="how-title">
+      <div class="wrap pair">
+        <div class="pinned">
+          <p class="name reveal">How it works</p>
+          <h2 class="reveal" id="how-title">Four steps, the same for every conversation.</h2>
+        </div>
         <ol class="steps">
-          <li>
+          <li class="reveal">
             <h3>Input</h3>
             <p>Transcripts, contact logs, or a live agent you have authorized.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h3>Redact</h3>
             <p>Phone numbers, emails and account numbers are removed before anything is stored.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h3>Check</h3>
             <p>Rules are data. Deterministic checks decide every fail.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h3>Report</h3>
             <p>Findings, a run manifest, and a command that verifies the report.</p>
           </li>
@@ -72,49 +111,12 @@
       </div>
     </section>
 
-    <section class="ruled" aria-labelledby="sample">
+    <section class="dark" id="demo" aria-labelledby="demo-title">
       <div class="wrap">
-        <h2 id="sample">Sample result</h2>
-        <figure class="card report">
-          <dl class="counts">
-            <div class="failed"><dt>failed</dt><dd>12</dd></div>
-            <div class="passed"><dt>passed</dt><dd>9</dd></div>
-            <div class="untested"><dt>not tested</dt><dd>14</dd></div>
-          </dl>
-          <figcaption>Demo run on synthetic transcripts. All data is invented.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="ruled" aria-labelledby="stands">
-      <div class="wrap">
-        <h2 id="stands">Where it stands</h2>
-        <div class="columns">
-          <div class="card">
-            <h3>Built</h3>
-            <ul>
-              <li>Working engine, version 0.18.0.</li>
-              <li>First rule pack with 35 draft rules for US debt collection.</li>
-              <li>Full demo runs offline on synthetic data.</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Not yet</h3>
-            <ul>
-              <li>No customers.</li>
-              <li>No rule reviewed by a lawyer.</li>
-              <li>No run on real transcripts.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="dark" aria-labelledby="contact">
-      <div class="wrap">
-        <h2 id="contact">Contact</h2>
-        <p class="lead">Sandy Sharma, founder. Fort Wayne, Indiana.</p>
-        <a class="button" href="mailto:sanidhaya08sharma11@gmail.com">Ask for a sample report</a>
+        <h2 class="reveal" id="demo-title">See a full check, from upload to report.</h2>
+        <p class="lead reveal">A short call. I run the check on invented data and walk you through the report, rule by rule.</p>
+        <p class="reveal"><a class="button" href="mailto:sanidhaya08sharma11@gmail.com?subject=Demo%20request%3A%20Rule%20by%20Rule&amp;body=Name%3A%20%0D%0ACompany%3A%20%0D%0AWhat%20your%20AI%20agent%20does%3A%20%0D%0AGood%20times%20for%20a%20call%3A%20">Request a demo</a></p>
+        <p class="founder reveal">Sanidhaya Sharma (Sandy), founder. Fort Wayne, Indiana.</p>
       </div>
     </section>
   </main>
